@@ -25,7 +25,7 @@ https://docs.nestjs.com/recipes/hot-reload
 
 ## 4. Setting dynamic routing
 
-**4.1** Mặc định routing sẽ lấy theo **employee.controller.ts**
+### 4.1 Mặc định routing sẽ lấy theo _employee.controller.ts_
 
 ![image](https://github.com/quan1997ap/Nestjs/assets/38683698/a52bfb51-6b6c-449e-817d-8ae2be183bcb)
 
@@ -34,7 +34,7 @@ Khi import module vào **app.module.ts** thì sẽ có router **/employee**
 ![image](https://github.com/quan1997ap/Nestjs/assets/38683698/5c92866a-b15f-4cf1-a4ea-e2e110662caf)
 
 
-**4.2** Dynamic router
+### 4.2 Dynamic router
 
 - File **app.module.ts**
 
