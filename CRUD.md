@@ -38,7 +38,8 @@ Khi import module vào **app.module.ts** thì sẽ có router **/employee**
 
 - File **app.module.ts**
 
-![image](https://github.com/quan1997ap/Nestjs/assets/38683698/5e3b6a1f-50d1-43b3-9fce-a06358e7bc17)
+![image](https://github.com/quan1997ap/Nestjs/assets/38683698/e1cfd26f-eb2d-4503-9ff0-ca502f2f88fe)
+
 
 - File **employee.controller.ts**
 
