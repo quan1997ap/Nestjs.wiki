@@ -12,8 +12,36 @@ https://docs.nestjs.com/cli/overview
   npm run start:dev
 ```
 
-## 2. Crud API
+## 2. Setup hot reload
+https://docs.nestjs.com/recipes/hot-reload
+
+
+## 3. Crud API
 ```
    nest g resource users --no-spec
    nest g resource employees --no-spec
 ```
+
+
+## 4. Setting dynamic routing
+
+**4.1** Mặc định routing sẽ lấy theo **employee.controller.ts**
+
+![image](https://github.com/quan1997ap/Nestjs/assets/38683698/a52bfb51-6b6c-449e-817d-8ae2be183bcb)
+
+Khi import module vào **app.module.ts** thì sẽ có router **/employee**
+
+![image](https://github.com/quan1997ap/Nestjs/assets/38683698/5c92866a-b15f-4cf1-a4ea-e2e110662caf)
+
+
+**4.2** Dynamic router
+
+- File **app.module.ts**
+
+![image](https://github.com/quan1997ap/Nestjs/assets/38683698/5e3b6a1f-50d1-43b3-9fce-a06358e7bc17)
+
+- File **employee.controller.ts**
+
+![image](https://github.com/quan1997ap/Nestjs/assets/38683698/d26e307e-f7f7-4159-aaf7-42c5986fe229)
+
+
