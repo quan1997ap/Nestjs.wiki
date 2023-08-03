@@ -14,5 +14,6 @@ https://docs.nestjs.com/cli/overview
 
 ## 2. Crud API
 ```
-   nest g resource users --no-spe
+   nest g resource users --no-spec
+   nest g resource employees --no-spec
 ```
