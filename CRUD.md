@@ -15,3 +15,9 @@ https://progressivecoder.com/how-to-build-a-nestjs-mongodb-crud-application-usin
 
 ### 1.2 Decorators cơ bản
 ![image](https://github.com/quan1997ap/Nestjs/assets/38683698/fbe650f4-7efe-45f0-80ff-7c14037cce6c)
+
+VD1: Get params và lấy id trong params 
+![image](https://github.com/quan1997ap/Nestjs/assets/38683698/bc32cdad-2372-41b7-a664-2dcbbd6461a8)
+
+VD2: Get params
+![image](https://github.com/quan1997ap/Nestjs/assets/38683698/0c69edf7-3288-49e2-9b6e-5b12a09ccf1a)
