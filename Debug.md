@@ -31,8 +31,8 @@ https://dev.to/gentax/nestjs-right-settings-for-debugging-kl0#:~:text=open%20to%
     ]
 }
 ```
+**3. Đặt debugger**
 
-## Đặt debugger
 ![image](https://github.com/quan1997ap/Nestjs/assets/38683698/2b56366f-9f81-4b53-aa4b-eb4e63022a1a)
 
 
