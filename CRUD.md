@@ -22,6 +22,8 @@ https://docs.nestjs.com/recipes/hot-reload
    nest g resource employees --no-spec
 ```
 
+=> Chọn **REST API** + **No Generate CRUD entry point**
+
 
 ## 4. Setting dynamic routing
 
