@@ -14,6 +14,8 @@
 ## Có 3 cách để [Binding pipes](https://docs.nestjs.com/pipes#binding-pipes):
 
 ### 1. pipe params
+Dùng từ khóa **ParseIntPipe**
+
 ```
 @Get(':id')
 async findOne(@Param('id', ParseIntPipe) id: number) {
@@ -22,7 +24,9 @@ async findOne(@Param('id', ParseIntPipe) id: number) {
 ```
 
 ### 2. pipe controler ( router )
-VD: https://docs.nestjs.com/websockets/pipes#binding-pipes
+VD: https://docs.nestjs.com/websockets/pipes#binding-pipes \
+Dùng từ khóa **@UsePipes(new ValidationPipe())**
+
 ```
 @UsePipes(new ValidationPipe())
 @SubscribeMessage('events')
