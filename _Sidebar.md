@@ -5,7 +5,7 @@
 
 ### CRUD
 > * [Init app](https://github.com/quan1997ap/Nestjs/wiki/Init-App)
-> * [Concept](https://github.com/quan1997ap/Nestjs/wiki/CRUD)
+> * [Concept](https://github.com/quan1997ap/Nestjs/wiki/Base-Concept)
 > * [First Module - CRUD](https://github.com/quan1997ap/Nestjs/wiki/CRUD-%E2%80%90-Module)
 > * [Pipe](https://github.com/quan1997ap/Nestjs/wiki/Pipe)
 > * [Validate ‐ Built‐in pipe](https://github.com/quan1997ap/Nestjs/wiki/Validate-%E2%80%90-Built%E2%80%90in-pipe)
