@@ -1,4 +1,3 @@
-## Concept
 Controllers should handle HTTP requests and delegate more complex tasks to providers. 
 
 
