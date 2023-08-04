@@ -31,6 +31,13 @@ https://dev.to/gentax/nestjs-right-settings-for-debugging-kl0#:~:text=open%20to%
     ]
 }
 ```
+
+
+Chú ý: Sửa file package.json
+```
+    "start:dev": "nest build --webpack --webpackPath webpack-hmr.config.js --watch",
+    "start:debug": "nest build --webpack --webpackPath webpack-hmr.config.js --debug --watch",
+```
 **3. Đặt debugger**
 
 ![image](https://github.com/quan1997ap/Nestjs/assets/38683698/2b56366f-9f81-4b53-aa4b-eb4e63022a1a)
