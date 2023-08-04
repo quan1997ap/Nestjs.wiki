@@ -30,4 +30,18 @@ handleEvent(client: Client, data: unknown): WsResponse<unknown> {
 
 ### 3. pipe global
 
-# PIPE Validate
+## Custom pipe
+
+```
+@Injectable()
+export class ValidationPipe implements PipeTransform {
+  transform(value: any, metadata: ArgumentMetadata) {
+    return value;
+  }
+}
+
+
+```
+
+# VALIDATE
+
