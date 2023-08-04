@@ -48,8 +48,6 @@ export class ValidationPipe implements PipeTransform {
     return value;
   }
 }
-
-
 ```
 
 # PIPE - validate
