@@ -21,3 +21,6 @@ https://progressivecoder.com/how-to-build-a-nestjs-mongodb-crud-application-usin
 
 **VD2: Get params** \
 ![image](https://github.com/quan1997ap/Nestjs/assets/38683698/0c69edf7-3288-49e2-9b6e-5b12a09ccf1a)
+
+**VD3: Get request data** \
+![image](https://github.com/quan1997ap/Nestjs/assets/38683698/f899afd2-c5d1-4602-8633-edb41eb99b5c)
