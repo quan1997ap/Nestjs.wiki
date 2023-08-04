@@ -255,7 +255,7 @@ Here, we add the BookController in the controllers array.
 If we now start the application, we will be able to access the endpoints at http://localhost:3000 and perform the CRUD operations as required.
 
 
-## TEST
+## 2. TEST
 Bỏ đuôi **.txt** + import postman
 
 [Nest js.postman_collection.json.txt](https://github.com/quan1997ap/Nestjs/files/12260045/Nest.js.postman_collection.json.txt)
