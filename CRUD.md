@@ -14,4 +14,4 @@ https://progressivecoder.com/how-to-build-a-nestjs-mongodb-crud-application-usin
 
 
 ### 1.2 Decorators cơ bản
-![image](https://github.com/quan1997ap/Nestjs/assets/38683698/a6d1439c-a091-4aff-a065-617a74c5e35f)
+![image](https://github.com/quan1997ap/Nestjs/assets/38683698/fbe650f4-7efe-45f0-80ff-7c14037cce6c)
