@@ -4,7 +4,7 @@
 > * [HOME](https://github.com/quan1997ap/Nestjs/wiki)
 
 ### CRUD
-> * [Init app](https://github.com/quan1997ap/Nestjs/wiki/CRUD)
+> * [Init app](https://github.com/quan1997ap/Nestjs/wiki/Init-App)
 > * [First Module - CRUD](https://github.com/quan1997ap/Nestjs/wiki/CRUD)
 > * [Pipe](https://github.com/quan1997ap/Nestjs/wiki/Pipe)
 > * [Validate ‐ Built‐in pipe](https://github.com/quan1997ap/Nestjs/wiki/Validate-%E2%80%90-Built%E2%80%90in-pipe)
