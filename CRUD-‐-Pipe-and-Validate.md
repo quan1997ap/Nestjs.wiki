@@ -1,8 +1,9 @@
-# PIPE transform
-
 **Pipes have two typical use cases:**
 * transformation: transform input data to the desired form (e.g., from string to integer)
 * validation: evaluate input data and if valid, simply pass it through unchanged; otherwise, throw an exception
+
+
+# PIPE - transformation
 
 **Vì sao không dùng middleware thay cho pipe**
 * How about creating validation middleware? This could work, but unfortunately it's not possible to create generic middleware which can be used across all contexts across the whole application. This is because middleware is unaware of the execution context, including the handler that will be called and any of its parameters.
@@ -47,5 +48,5 @@ export class ValidationPipe implements PipeTransform {
 
 ```
 
-# VALIDATE
+# PIPE - validate
 
