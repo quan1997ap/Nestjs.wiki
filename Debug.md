@@ -3,7 +3,7 @@
 **1. Chọn trình debug ( Node js )**
 ![image](https://github.com/quan1997ap/Nestjs/assets/38683698/1b56c4b6-7c5e-4703-a752-a9bc01851365)
 
-**1. Config file _launch.json_**
+**2. Config file _launch.json_**
 https://dev.to/gentax/nestjs-right-settings-for-debugging-kl0#:~:text=open%20to%20VSCode%20settings%2C%20then,select%20Always%20from%20the%20dropdown.&text=It%20enables%20debug%20and%20console.
 
 ```
