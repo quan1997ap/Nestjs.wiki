@@ -1,4 +1,5 @@
-### Create new
+### Create new resource
+
 **1. Resource = controller + service + model + module ( Option tạo đầy đủ )**
 
 ```
