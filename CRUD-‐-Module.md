@@ -1,4 +1,4 @@
-### Create new resource
+# 1. Create new resource
 
 **1. Resource = controller + service + model + module ( Option tạo đầy đủ )**
 
@@ -13,12 +13,8 @@ Kết quả
 ![image](https://github.com/quan1997ap/Nestjs/assets/38683698/adfab292-af42-487f-8197-29de49e41902)
 
 
-
-# Link hướng dẫn
-https://progressivecoder.com/how-to-build-a-nestjs-mongodb-crud-application-using-mongoose/
-
-
-# Chi tiết
+# Hướng dẫn chi tiết
+Link : https://progressivecoder.com/how-to-build-a-nestjs-mongodb-crud-application-using-mongoose/
 
 ## 1 – Install NestJS Mongoose Package
 The first step to create a NestJS MongoDB CRUD application using Mongoose is to install NestJS Mongoose package in our NestJS project. You can use the below command for the same.
