@@ -1,5 +1,9 @@
 # PIPE transform
-Dùng để **validate** dữ liệu đầu vào khi client gửi lên trước khi truyền vào **Provider** ( thao tác với DB ) \
+
+**Pipes have two typical use cases:**
+* transformation: transform input data to the desired form (e.g., from string to integer)
+* validation: evaluate input data and if valid, simply pass it through unchanged; otherwise, throw an exception
+
 **Các pipe cơ bản** [Nestjs pipe](https://docs.nestjs.com/pipes)
 
 ## Có 3 cách để set pipe:
