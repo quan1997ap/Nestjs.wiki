@@ -33,7 +33,7 @@ https://dev.to/gentax/nestjs-right-settings-for-debugging-kl0#:~:text=open%20to%
 ```
 
 
-Chú ý: Sửa file package.json
+Chú ý: Sửa file **package.json** để vừa **debug** vừa **hot-reload**
 ```
     "start:dev": "nest build --webpack --webpackPath webpack-hmr.config.js --watch",
     "start:debug": "nest build --webpack --webpackPath webpack-hmr.config.js --debug --watch",
