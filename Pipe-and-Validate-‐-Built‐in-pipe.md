@@ -6,6 +6,7 @@
 * Thường dùng để validate data dạng nguyên thủy ( number, string, .... )
 
 Có các validator cơ bản sau
+
 ![image](https://github.com/quan1997ap/Nestjs/assets/38683698/1b7b0eae-4c6d-4020-b675-003e86df1892)
 
 **How to Use** 
