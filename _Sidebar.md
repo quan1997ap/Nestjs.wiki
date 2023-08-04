@@ -6,8 +6,9 @@
 ### CRUD
 > * [Init app](https://github.com/quan1997ap/Nestjs/wiki/CRUD)
 > * [First Module - CRUD](https://github.com/quan1997ap/Nestjs/wiki/CRUD)
-> * [Pipe - Basic validate](https://github.com/quan1997ap/Nestjs/wiki/Pipe-and-Validate-%E2%80%90-Built%E2%80%90in-pipe)
-> * [Validate](https://github.com/quan1997ap/Nestjs/wiki/Validate)
+> * [Validate ‐ Built‐in pipe](https://github.com/quan1997ap/Nestjs/wiki/Pipe-and-Validate-%E2%80%90-Built%E2%80%90in-pipe)
+> * [Validate - Joy](https://github.com/quan1997ap/Nestjs/wiki/Validate-%E2%80%90-Object-schema-validation-%E2%80%90-Joi)
+> * [Class validator(https://github.com/quan1997ap/Nestjs/wiki/Validate-%E2%80%90-Class-validator)
 
 ### DEBUG
 > * [DEBUG](https://github.com/quan1997ap/Nestjs/wiki/Debug)
