@@ -6,9 +6,16 @@
 
 **Các pipe cơ bản** [Nestjs pipe](https://docs.nestjs.com/pipes)
 
-## Có 3 cách để set pipe:
+## Có 3 cách để [Binding pipes](https://docs.nestjs.com/pipes#binding-pipes):
 
 ### 1. pipe params
+```
+@Get(':id')
+async findOne(@Param('id', ParseIntPipe) id: number) {
+  return this.catsService.findOne(id);
+}
+```
+
 ### 2. pipe controler ( router )
 VD: https://docs.nestjs.com/websockets/pipes#binding-pipes
 ```
@@ -19,6 +26,8 @@ handleEvent(client: Client, data: unknown): WsResponse<unknown> {
   return { event, data };
 }
 ```
+
+
 ### 3. pipe global
 
 # PIPE Validate
