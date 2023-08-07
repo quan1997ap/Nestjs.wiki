@@ -1,5 +1,6 @@
 Controllers should handle HTTP requests and delegate more complex tasks to providers. 
 
+# API
 ### 1.1 Phân biệt các API 
 **Xắp xếp các API cùng method theo thứ tự số lượng params tăng dần**
 
