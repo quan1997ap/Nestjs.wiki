@@ -9,6 +9,7 @@
 **Vd** như class ClassA  phụ thuộc vào ClassB. KHi khởi tạo ClassA cần truyền vào instance của ClassB. \
 Càng nhiều phụ thuộc thì càng khó kiểm soát. Mỗi lần muốn sử dụng thì phải khởi tạo 1 instance + các instance đi kèm nó. \
 Dẫn tới việc kiểm soát các instance này rất khó. \
+
 ```
 class ClassA {
   b: ClassB
@@ -31,6 +32,8 @@ const a = new ClassA(b)
 ##  Dependency Injection Patterm
 ###  Concept
    *  **Container**: Chứa tất cả các thành phần phụ thuộc. Khi cần dùng thì lấy từ container
+   *  **Injector**: Class quản lý các _containers . Trong class Injector cung cấp phương thức get đế lấy Instance tương ứng.
+   *  Khi cần lấy 1 instance =>  Lấy thông qua method get của Injector.
 
 
 **VD:** Run code at https://www.typescriptlang.org/play
