@@ -13,4 +13,4 @@
 > * [Class validator](https://github.com/quan1997ap/Nestjs/wiki/Validate-%E2%80%90-Class-validator)
 
 ### DEBUG
-> * [DEBUG](https://github.com/quan1997ap/Nestjs/wiki/Debug)
+> * [Debug code Visual studio code](https://github.com/quan1997ap/Nestjs/wiki/Debug)
