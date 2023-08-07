@@ -5,8 +5,8 @@
 
 # 2. Dependency Injection
 ## Vì sao phải dùng Dependency?
-Các Class có thể phụ thuộc vào nhau \
-Vd như class ClassA  phụ thuộc vào ClassB. KHi khởi tạo ClassA cần truyền vào instance của ClassB. \
+**Các Class có thể phụ thuộc vào nhau** \
+**Vd** như class ClassA  phụ thuộc vào ClassB. KHi khởi tạo ClassA cần truyền vào instance của ClassB. \
 Càng nhiều phụ thuộc thì càng khó kiểm soát. Mỗi lần muốn sử dụng thì phải khởi tạo 1 instance + các instance đi kèm nó. \
 Dẫn tới việc kiểm soát các instance này rất khó. \
 ```
@@ -33,7 +33,8 @@ const a = new ClassA(b)
    *  **Container**: Chứa tất cả các thành phần phụ thuộc. Khi cần dùng thì lấy từ container
 
 
-vd: https://www.typescriptlang.org/play?ssl=32&ssc=12&pln=1&pc=1#code/MYGwhgzhAECqEFMBOBlZA3AlsB0DeAUNMdABYIggD2AFAJTQBc06VmAJoSd9MFQHYQqIBADpqAcxrQA5AAkK1aAEloYALZxEqDNgQzodIiQC+BMwVCQY8ZACUEAByoQALlSQBPfMeKuEbvRMLGycvjx8gsJiktLyilQqapq2SA7Obh6eBkbcZmZWUCr8AFYIwO5IPtyOSJjoYP7QAPqRrmCY-MjQALzQXQDu0ACyYI70ANwT4ZFuSACuFR7StfWNuM21VFjsyMxg-J4A2gC6vdCnhlw8fqSYEKKbSNscyKIAZh4AomDApNI0bRYHDBA6eBg9AB80FcdwerQE7U6b0QrmkQL0ABp+gghhicEEGLlTARwhIEGjoPiEABpBCefaHQzVG68ARuKm6HDKQTtfggvqw+6PNodLpIUTktHUung6as6CYd7SACE1J5bgOILo1wVt2eQy+SGeSBoACIAHKJLY7br8KiuaCfeb8dhm4k3MwKpAU+ZIficpDAhAavk4eUkiyWdmOzplCrnQbFeOVaRHVJoINYrT2JwuSqeM50aazR3zbSZ4PnOPlVySik0DNchDF6O86A+5zV0q1+to1LpfNZIzl5CVvSiciUWhGTtUUT+QJ0IA
+**VD:** Run code at https://www.typescriptlang.org/play
+
 ```
     class UserService {
       hello() : void{
