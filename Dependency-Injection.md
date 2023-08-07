@@ -32,7 +32,13 @@ const a = new ClassA(b)
 ##  Dependency Injection Patterm
 ###  Concept
    *  **Container**: Chứa tất cả các thành phần phụ thuộc. Khi cần dùng thì lấy từ container
-   *  **Injector**: Class quản lý các _containers . Trong class Injector cung cấp phương thức get đế lấy Instance tương ứng.
+   *  **Injector**: Class quản lý các _containers.
+         -  Khởi tạo **Injector** chúng ta **Provider**  các Class. 
+            **Injector** sẽ nhận vào các Class và khởi tạo các instances ( quản lý instances đã khởi tạo )
+         -  Trong class Injector cung cấp phương thức get đế lấy Instance tương ứng.
+         -  Injector sẽ có scope tương ứng
+                + Injector Global
+                + Injector Module
    *  Khi cần lấy 1 instance =>  Lấy thông qua method get của Injector.
 
 
