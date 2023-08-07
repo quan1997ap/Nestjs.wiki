@@ -1,6 +1,6 @@
 Controllers should handle HTTP requests and delegate more complex tasks to providers. 
 
-# API
+# 1. API
 ### 1.1 Phân biệt các API 
 **Xắp xếp các API cùng method theo thứ tự số lượng params tăng dần**
 
@@ -18,3 +18,8 @@ Controllers should handle HTTP requests and delegate more complex tasks to provi
 
 **VD3: Get request data** \
 ![image](https://github.com/quan1997ap/Nestjs/assets/38683698/f899afd2-c5d1-4602-8633-edb41eb99b5c)
+
+
+# 2. Controller
+### 2.1 Router 
+![image](https://github.com/quan1997ap/Nestjs/assets/38683698/7d56eda5-5c5b-4eba-b94c-91a1a6935c1e)
