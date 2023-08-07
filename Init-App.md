@@ -15,4 +15,16 @@ https://docs.nestjs.com/recipes/hot-reload
 ### Debugger setting
 https://github.com/quan1997ap/Nestjs/wiki/Debug
 
+### Run app
+
+**start**
+```
+   npm run start:dev
+```
+
+
+**debug**
+```
+   npm run start:debug
+```
 
