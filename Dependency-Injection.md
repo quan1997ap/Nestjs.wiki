@@ -36,9 +36,9 @@ const a = new ClassA(b)
          -  Khởi tạo **Injector** chúng ta **Provider**  các Class. 
             **Injector** sẽ nhận vào các Class và khởi tạo các instances ( quản lý instances đã khởi tạo )
          -  Trong class **Injector** cung cấp phương thức **get** đế lấy Instance tương ứng.
-         -  Injector sẽ có **scope** tương ứng
-                + Injector Global
-                + Injector Module
+         -  Injector sẽ có **scope** tương ứng \
+                + Injector Global \
+                + Injector Module 
    *  Khi cần lấy 1 instance =>  Lấy thông qua method get của Injector.
 
 
