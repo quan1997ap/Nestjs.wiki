@@ -38,6 +38,25 @@ export class BookService {
 }
 ```
 
+
+**book.module.ts**
+```
+import { BookService } from './book.service';
+@Module({
+  imports: [
+    MongooseModule.forFeature([{ name: Book.name, schema: BookSchema }]),
+  ],
+  controllers: [BookController],
+  providers: [
+    {
+      provide: BookService,
+      useClass: BookMockService,
+    },
+  ],
+})
+export class BookModule {}
+```
+
 # Use Value
 
 
