@@ -1,6 +1,10 @@
+Custom service/instance cần sử dụng.
+
 # Use Class
+Có 2 class. real và mock
 
 **book-mock.service.ts**
+
 ```
 import { Injectable } from '@nestjs/common';
 import { InjectModel } from '@nestjs/mongoose';
@@ -17,7 +21,22 @@ export class BookMockService {
 }
 ```
 
+**book.service.ts**
+```
+import { Injectable } from '@nestjs/common';
+import { InjectModel } from '@nestjs/mongoose';
+import { Model } from 'mongoose';
+import { Book, BookDocument } from './book.schema';
 
+@Injectable()
+export class BookService {
+  constructor(@InjectModel(Book.name) private bookModel: Model<BookDocument>) {}
+
+  realFunction() {
+    return 'real data';
+  }
+}
+```
 
 # Use Value
 
