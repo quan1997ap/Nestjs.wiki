@@ -20,3 +20,6 @@
 
 ### DEBUG
 > * [Debug code Visual studio code](https://github.com/quan1997ap/Nestjs/wiki/Debug)
+
+### Catch Error
+> * [Exception filter](https://github.com/quan1997ap/Nestjs/wiki/Exception%E2%80%90filters)
