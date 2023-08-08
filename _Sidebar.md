@@ -15,7 +15,7 @@
 
 ### PROVIDER
 > * [Dependency Injection](https://github.com/quan1997ap/Nestjs/wiki/Dependency-Injection)
-
+> * [Config Provider](https://github.com/quan1997ap/Nestjs/wiki/Config-Provider)
 
 ### DEBUG
 > * [Debug code Visual studio code](https://github.com/quan1997ap/Nestjs/wiki/Debug)
