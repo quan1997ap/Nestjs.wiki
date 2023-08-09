@@ -1,4 +1,15 @@
-Custom service/instance cần sử dụng.
+## Custom service/instance cần sử dụng. https://www.tektutorialshub.com/angular/angular-providers/
+
+The Providers are registered using the token. The tokens are used to locate the provider. \
+We can create three types of the token. \
+Type Token, string token & Injection Token. \
+The Provider also tells the [Angular Injector](https://www.tektutorialshub.com/angular/angular-injector-injectable-inject/) how to create the instance of dependency. 
+There are four ways by which you can create the dependency: 
+They are  
+* Class Provider (useClass), 
+* Value Provider (useValue ), 
+* Factory Provider ( useFactory )
+* Aliased Class Provider ( useExisting).
 
 # Use Class
 Có 2 class. real và mock
